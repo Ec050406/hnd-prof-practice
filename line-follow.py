@@ -2,7 +2,7 @@ from picarx import Picarx
 from time import sleep, time
 
 # ---- Tuning ----
-POWER = 10            # drive power; keep low so the car can react in time
+POWER = 1            # drive power; keep low so the car can react in time
 OFFSET = 20           # steering angle used to correct back onto the line
 GAP_TIME = 0.2        # s: keep going if the line vanishes briefly (small gaps, bumps)
 RECOVER_POWER = 10    # power while reversing to find a lost line
